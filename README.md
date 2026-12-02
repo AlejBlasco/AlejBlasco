@@ -6,8 +6,6 @@
 
 I lead teams, shape architectures (Clean Architecture, Vertical Slice, CQRS) and ship them with Docker and CI/CD on GitHub Actions. Lately I spend a lot of time on applied AI: agents and developer tooling.
 
-📘 Worth a look: [tech-lead-playbook](https://github.com/AlejBlasco/tech-lead-playbook), opinionated, worked examples of how I approach technical decisions, code review, estimation and technical debt.
-
 ## What I do
 
 <table>
@@ -19,6 +17,8 @@ I lead teams, shape architectures (Clean Architecture, Vertical Slice, CQRS) and
     <td width="50%" valign="top">
       <h3>Technical leadership</h3>
       Architecture decision records, code review, estimation and software quality practices that help teams ship with confidence.
+      <br><br>
+      <a href="https://github.com/AlejBlasco/tech-lead-playbook">tech-lead-playbook</a>: opinionated, worked examples on decisions, code review, estimation and technical debt.
     </td>
   </tr>
   <tr>
